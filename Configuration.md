@@ -5,7 +5,7 @@
 All settings live under **OctoPrint Settings → Plugins → Log Monitor** and take effect as
 soon as you save. Values outside the allowed range are clamped automatically.
 
-<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/65457406322547cd325334d261c9f8a1628ea05a/assets/img/settings.png" width="640" alt="Log Monitor settings dialog">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/ab354ac4c6b4e8030dfdad50d099e29ca4b3a0bc/assets/img/settings.png" width="640" alt="Log Monitor settings dialog">
 
 ## Display Settings
 
