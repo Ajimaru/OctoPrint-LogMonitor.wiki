@@ -35,7 +35,7 @@ picked up automatically.
 
 ## Live Log Stream
 
-<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/48f244c73608e6b1519f426ff9f4a16351cc5d56/assets/img/live-stream.png" width="588" alt="Live log stream with colour-coded severity levels">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/fc078e514bb2a3d7b6136f949f41630bbcccee4d/assets/img/live-stream.png" width="588" alt="Live log stream with colour-coded severity levels">
 
 1. Open the **Log Monitor** tab and pick a log file.
 2. Click **Start Streaming**. The view shows up to 100 recent lines, then new lines as they
@@ -49,19 +49,23 @@ file.
 
 ## Search Logs
 
-<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/48f244c73608e6b1519f426ff9f4a16351cc5d56/assets/img/search.png" width="588" alt="Search results with highlighted matches and paging">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/fc078e514bb2a3d7b6136f949f41630bbcccee4d/assets/img/search.png" width="588" alt="Search results with highlighted matches and paging">
 
 1. Open **Search Logs**, pick a file and enter a query.
 2. Select the severity levels to include and click **Search**.
 3. Page through the results with **Previous** and **Next**; matches are highlighted.
 
+**Regex** treats the query as a regular expression, **Match case** matches upper and lower
+case exactly; the setting *Enable regex search by default* decides how **Regex** starts. An
+invalid expression shows its error instead of results. A match that runs too long is
+stopped by the `regex` package the plugin installs; without that package, patterns with
+nested quantifiers such as `(a+)+` are refused.
+
 **Export CSV** and **Export TXT** download the current results for offline analysis.
-Regular-expression and case-sensitive matching are available through the REST API
-(`use_regex`, `case_sensitive`); the search form has no switch for them yet.
 
 ## Alerts and history
 
-<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/48f244c73608e6b1519f426ff9f4a16351cc5d56/assets/img/sidebar.png" width="300" alt="Sidebar widget with alert counters">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/fc078e514bb2a3d7b6136f949f41630bbcccee4d/assets/img/sidebar.png" width="300" alt="Sidebar widget with alert counters">
 
 When a watched log gets a line at one of the trigger levels (default WARNING, ERROR,
 CRITICAL):
@@ -71,7 +75,7 @@ CRITICAL):
 - a toast appears, if in-app notifications are enabled;
 - the entry is added to the **History List** tab.
 
-<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/48f244c73608e6b1519f426ff9f4a16351cc5d56/assets/img/alert-history.png" width="588" alt="Alert history list">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/fc078e514bb2a3d7b6136f949f41630bbcccee4d/assets/img/alert-history.png" width="588" alt="Alert history list">
 
 Clicking the navbar badge or **Open History List** opens the history and resets the
 counters; **Clear Alerts** resets them without opening the tab. **Clear History** removes

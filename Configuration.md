@@ -5,7 +5,7 @@
 All settings live under **OctoPrint Settings → Plugins → Log Monitor** and take effect as
 soon as you save. Values outside the allowed range are clamped automatically.
 
-<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/48f244c73608e6b1519f426ff9f4a16351cc5d56/assets/img/settings.png" width="640" alt="Log Monitor settings dialog">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/fc078e514bb2a3d7b6136f949f41630bbcccee4d/assets/img/settings.png" width="640" alt="Log Monitor settings dialog">
 
 ## Display Settings
 
@@ -28,7 +28,7 @@ soon as you save. Values outside the allowed range are clamped automatically.
 
 | Setting                        | Key                    | Default | Range  | Description                                        |
 | ------------------------------ | ---------------------- | ------- | ------ | -------------------------------------------------- |
-| Enable regex search by default | `regex_search_enabled` | off     | —      | Meant to pre-enable regex queries; the search form does not apply it yet. |
+| Enable regex search by default | `regex_search_enabled` | off     | —      | Turns the **Regex** switch of the search form on by default. |
 | Results per page               | `search_page_size`     | `50`    | 10–500 | Search results per page.                           |
 
 ## Alerts & Notifications
