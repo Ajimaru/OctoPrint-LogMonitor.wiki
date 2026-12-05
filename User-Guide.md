@@ -7,6 +7,8 @@ The tab streams and searches OctoPrint's log files; a background monitor raises 
 WARNING, ERROR and CRITICAL entries even while the tab is closed. Settings are described on
 the [Configuration](Configuration) page.
 
+The interface follows OctoPrint's language setting; English and German are included.
+
 ## How it works
 
 ```mermaid
@@ -35,7 +37,7 @@ picked up automatically.
 
 ## Live Log Stream
 
-<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/fc078e514bb2a3d7b6136f949f41630bbcccee4d/assets/img/live-stream.png" width="588" alt="Live log stream with colour-coded severity levels">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/96da8f7d7908e42c6b080b9be21f8c9fd35486a3/assets/img/live-stream.png" width="588" alt="Live log stream with colour-coded severity levels">
 
 1. Open the **Log Monitor** tab and pick a log file.
 2. Click **Start Streaming**. The view shows up to 100 recent lines, then new lines as they
@@ -49,7 +51,7 @@ file.
 
 ## Search Logs
 
-<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/fc078e514bb2a3d7b6136f949f41630bbcccee4d/assets/img/search.png" width="588" alt="Search results with highlighted matches and paging">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/96da8f7d7908e42c6b080b9be21f8c9fd35486a3/assets/img/search.png" width="588" alt="Search results with highlighted matches and paging">
 
 1. Open **Search Logs**, pick a file and enter a query.
 2. Select the severity levels to include and click **Search**.
@@ -65,7 +67,7 @@ nested quantifiers such as `(a+)+` are refused.
 
 ## Alerts and history
 
-<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/fc078e514bb2a3d7b6136f949f41630bbcccee4d/assets/img/sidebar.png" width="300" alt="Sidebar widget with alert counters">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/96da8f7d7908e42c6b080b9be21f8c9fd35486a3/assets/img/sidebar.png" width="300" alt="Sidebar widget with alert counters">
 
 When a watched log gets a line at one of the trigger levels (default WARNING, ERROR,
 CRITICAL):
@@ -75,7 +77,7 @@ CRITICAL):
 - a toast appears, if in-app notifications are enabled;
 - the entry is added to the **History List** tab.
 
-<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/fc078e514bb2a3d7b6136f949f41630bbcccee4d/assets/img/alert-history.png" width="588" alt="Alert history list">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/96da8f7d7908e42c6b080b9be21f8c9fd35486a3/assets/img/alert-history.png" width="588" alt="Alert history list">
 
 Clicking the navbar badge or **Open History List** opens the history and resets the
 counters; **Clear Alerts** resets them without opening the tab. **Clear History** removes
