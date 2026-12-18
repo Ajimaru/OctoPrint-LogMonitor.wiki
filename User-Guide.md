@@ -37,7 +37,7 @@ picked up automatically.
 
 ## Live Log Stream
 
-<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/c98c193f91c04ab9e8c02ef4f07072f3cdef663c/assets/img/live-stream.png" width="588" alt="Live log stream with colour-coded severity levels">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/3c3a9575b574bd2bec2d8dae5a2eafb3de4294ef/assets/img/live-stream.png" width="588" alt="Live log stream with colour-coded severity levels">
 
 1. Open the **Log Monitor** tab and pick a log file.
 2. Click **Start Streaming**. The view shows up to 100 recent lines, then new lines as they
@@ -51,7 +51,7 @@ file.
 
 ## Search Logs
 
-<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/c98c193f91c04ab9e8c02ef4f07072f3cdef663c/assets/img/search.png" width="588" alt="Search results with highlighted matches and paging">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/3c3a9575b574bd2bec2d8dae5a2eafb3de4294ef/assets/img/search.png" width="588" alt="Search results with highlighted matches and paging">
 
 1. Open **Search Logs**, pick a file and enter a query.
 2. Select the severity levels to include and click **Search**.
@@ -67,7 +67,7 @@ nested quantifiers such as `(a+)+` are refused.
 
 ## Alerts and history
 
-<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/c98c193f91c04ab9e8c02ef4f07072f3cdef663c/assets/img/sidebar.png" width="300" alt="Sidebar widget with alert counters">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/3c3a9575b574bd2bec2d8dae5a2eafb3de4294ef/assets/img/sidebar.png" width="300" alt="Sidebar widget with alert counters">
 
 When a watched log gets a line at one of the trigger levels (default WARNING, ERROR,
 CRITICAL):
@@ -77,7 +77,7 @@ CRITICAL):
 - a toast appears, if in-app notifications are enabled;
 - the entry is added to the **History List** tab.
 
-<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/c98c193f91c04ab9e8c02ef4f07072f3cdef663c/assets/img/alert-history.png" width="588" alt="Alert history list">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-LogMonitor/3c3a9575b574bd2bec2d8dae5a2eafb3de4294ef/assets/img/alert-history.png" width="588" alt="Alert history list">
 
 Clicking the navbar badge or **Open History List** opens the history and resets the
 counters; **Clear Alerts** resets them without opening the tab. **Clear History** removes

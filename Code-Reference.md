@@ -1,7 +1,7 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`c98c193`](https://github.com/Ajimaru/OctoPrint-LogMonitor/commit/c98c193f91c04ab9e8c02ef4f07072f3cdef663c)
+> Generated from the Python docstrings and JSDoc comments at commit [`3c3a957`](https://github.com/Ajimaru/OctoPrint-LogMonitor/commit/3c3a9575b574bd2bec2d8dae5a2eafb3de4294ef)
 > on every wiki sync. Edit the source code, not this page.
 
 **Python:** [`octoprint_logmonitor`](#octoprint_logmonitor) · [`octoprint_logmonitor.log_parser`](#octoprint_logmonitorlog_parser) · [`octoprint_logmonitor.log_searcher`](#octoprint_logmonitorlog_searcher) · [`octoprint_logmonitor.log_tailer`](#octoprint_logmonitorlog_tailer) · [`octoprint_logmonitor.security`](#octoprint_logmonitorsecurity)
