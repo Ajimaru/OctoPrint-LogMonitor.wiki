@@ -1,7 +1,7 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`9299ea9`](https://github.com/Ajimaru/OctoPrint-LogMonitor/commit/9299ea9f069ab49a90117df7e5771370585e356e)
+> Generated from the Python docstrings and JSDoc comments at commit [`6bfda97`](https://github.com/Ajimaru/OctoPrint-LogMonitor/commit/6bfda97cbdcc0705f196fa7a17c9d7a603544736)
 > on every wiki sync. Edit the source code, not this page.
 
 **Python:** [`octoprint_logmonitor`](#octoprint_logmonitor) · [`octoprint_logmonitor.log_parser`](#octoprint_logmonitorlog_parser) · [`octoprint_logmonitor.log_searcher`](#octoprint_logmonitorlog_searcher) · [`octoprint_logmonitor.log_tailer`](#octoprint_logmonitorlog_tailer) · [`octoprint_logmonitor.security`](#octoprint_logmonitorsecurity)
@@ -583,7 +583,7 @@ View model behind the Log Monitor tab, navbar badge and sidebar widget.
 - `parameters` (Array): Injected settingsViewModel and loginStateViewModel.
 
 <details>
-<summary>Members (42)</summary>
+<summary>Members (43)</summary>
 
 **`pluginAjax(opts)`**
 
@@ -802,6 +802,16 @@ Download a log file; shows the server's error message on failure.
 **Parameters**
 
 - `filename` (string): Log file name.
+
+**`notify(detail)`**
+
+Show a sticky error notification for a failed log download.
+
+**Parameters**
+
+- `[detail]` (string): Error detail reported by the server, if any.
+
+**Returns (void):**
 
 **`loadAlertHistory()`**
 
